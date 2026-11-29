@@ -1,6 +1,57 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-28",
  "reports": [
+  {
+   "date": "2026-11-28",
+   "mode": "sat",
+   "daily_asof": "2026-11-27",
+   "market_asof": "2026-11-27",
+   "title": "5.6% 반등 뒤 호르무즈 기뢰 주장이 월요일 시가를 시험한다",
+   "summary": "S&P 500은 추수감사절 주간에 5.6% 올라 반등했지만, 토요일 이란 혁명수비대가 호르무즈 해협에서 유조선 2척이 기뢰에 부딪혀 불탔다고 주장하면서 유가 경로의 위험이 다시 커졌습니다. 연준은 12월 8~9일 회의를 앞두고 토요일부터 발언 자제 기간에 들어가, 월요일에는 금리 인상 경계가 그대로 이어질 가능성이 큽니다.",
+   "falsify": "월요일 VIX가 금요일 종가 23.81에서 20 아래로 내려가고 브렌트유가 금요일 대비 1% 이내에서 움직이면, 주말 지정학 소식이 월요일 시가를 누른다는 이 판단은 틀린 것입니다.",
+   "score": 64,
+   "level": "주의",
+   "p": 71,
+   "stage": "새로운 논리 탄생",
+   "items": 2,
+   "sig": {
+    "cape": [
+     39.37,
+     "red"
+    ],
+    "bi": [
+     218,
+     "red"
+    ],
+    "fg": [
+     25,
+     "red"
+    ],
+    "aaii": [
+     45.4,
+     "yellow"
+    ],
+    "odte": [
+     63,
+     "yellow"
+    ],
+    "vix": [
+     23.81,
+     "yellow"
+    ],
+    "spread": [
+     0.25,
+     "green"
+    ]
+   },
+   "en": {
+    "title": "After a 5.6% rebound, Hormuz mine claims test Monday's open",
+    "summary": "The S&P 500 rebounded 5.6% in Thanksgiving week, but on Saturday Iran's Revolutionary Guards said two tankers hit mines and caught fire in the Strait of Hormuz, reviving oil supply risk. The Fed entered its blackout period on Saturday ahead of the December 8 to 9 meeting, so hiking concerns are likely to carry into Monday.",
+    "falsify": "This call is wrong if the VIX falls below 20 from Friday's close of 23.81 on Monday and Brent moves less than 1% from Friday.",
+    "level": "Caution",
+    "stage": "New Paradigm"
+   }
+  },
   {
    "date": "2026-11-22",
    "mode": "sun",
