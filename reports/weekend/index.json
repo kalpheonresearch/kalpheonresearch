@@ -1,6 +1,57 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "reports": [
+  {
+   "date": "2026-11-29",
+   "mode": "sun",
+   "daily_asof": "2026-11-27",
+   "market_asof": "2026-11-27",
+   "title": "5.6% 반등이 금요일 고용과 호르무즈 기뢰 공방을 견딜 수 있나",
+   "summary": "S&P 500은 추수감사절 주간에 5.6% 올라 7,297.49로 마감했지만, 주말 동안 호르무즈 해협 기뢰 공방이 격해지며 유가 위험이 다시 커졌습니다. 이번 주는 화요일 ISM 제조업에서 금요일 11월 고용까지 지표가 몰려 있어, 다음 주 12월 8~9일 FOMC 인상 폭에 대한 기대를 시험합니다.",
+   "falsify": "이번 주 VIX가 20 아래로 내려가고 공포탐욕이 55를 넘으면, 지정학과 인상 경계가 반등을 누른다는 이 판단은 틀린 것입니다.",
+   "score": 64,
+   "level": "주의",
+   "p": 71,
+   "stage": "새로운 논리 탄생",
+   "items": 2,
+   "sig": {
+    "cape": [
+     39.37,
+     "red"
+    ],
+    "bi": [
+     218,
+     "red"
+    ],
+    "fg": [
+     25,
+     "red"
+    ],
+    "aaii": [
+     45.4,
+     "yellow"
+    ],
+    "odte": [
+     63,
+     "yellow"
+    ],
+    "vix": [
+     23.81,
+     "yellow"
+    ],
+    "spread": [
+     0.25,
+     "green"
+    ]
+   },
+   "en": {
+    "title": "Can the 5.6% rebound survive Friday's jobs report and the Hormuz mine clash",
+    "summary": "The S&P 500 rose 5.6% in Thanksgiving week to close at 7,297.49, but the clash over mines in the Strait of Hormuz escalated over the weekend and revived oil risk. Data is packed from Tuesday's ISM manufacturing to Friday's November jobs report, testing expectations for the size of the hike at the December 8 to 9 FOMC.",
+    "falsify": "This call is wrong if the VIX falls below 20 and Fear & Greed rises above 55 this week, since that would mean geopolitics and hiking concerns are not holding back the rebound.",
+    "level": "Caution",
+    "stage": "New Paradigm"
+   }
+  },
   {
    "date": "2026-11-28",
    "mode": "sat",
