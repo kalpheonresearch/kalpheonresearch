@@ -1,6 +1,69 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "reports": [
+  {
+   "date": "2026-11-30",
+   "score": 64,
+   "level": "주의",
+   "p": 73,
+   "stage": "새로운 논리 탄생",
+   "vix": 21.96,
+   "fg": 29,
+   "y10": 4.93,
+   "verdict": "기술주 반등으로 공포는 누그러졌지만 밸류에이션은 과열이고 금리 인상 경계로 장단기 금리차가 좁아졌습니다. Kalpheon Index는 64점, 사이클 위치 P는 73.0%로 주의 단계이며 위험 경계선인 67점까지 3점 남았습니다.",
+   "falsify": "10Y-2Y 스프레드가 0 이하로 역전되어 Kalpheon Index가 67점 이상으로 올라가거나, VIX 20 하회와 공포탐욕 55 상회가 함께 나오면 이 판정은 틀린 것입니다.",
+   "asof": "2026-11-30",
+   "counts": [
+    2,
+    5,
+    0
+   ],
+   "sig": {
+    "cape": [
+     39.37,
+     "red"
+    ],
+    "bi": [
+     218,
+     "red"
+    ],
+    "fg": [
+     29,
+     "yellow"
+    ],
+    "aaii": [
+     45.4,
+     "yellow"
+    ],
+    "odte": [
+     63,
+     "yellow"
+    ],
+    "vix": [
+     21.96,
+     "yellow"
+    ],
+    "spread": [
+     0.19,
+     "yellow"
+    ]
+   },
+   "stale": [
+    "MOVE",
+    "MOVE 등락"
+   ],
+   "og": true,
+   "en": {
+    "level": "Caution",
+    "stage": "New Paradigm",
+    "verdict": "A tech rebound eased fear, but valuations are stretched and rate-hike worries are flattening the curve. The Kalpheon Index is 64 and Cycle Position (P) is 73.0%, in the Caution stage and 3 points below the Danger threshold of 67.",
+    "falsify": "This call is wrong if the 10Y-2Y spread inverts to 0 or below and lifts the Kalpheon Index to 67 or higher, or if the VIX falls below 20 while Fear & Greed rises above 55.",
+    "stale": [
+     "MOVE",
+     "MOVE change"
+    ]
+   }
+  },
   {
    "date": "2026-11-27",
    "score": 64,
@@ -865,58 +928,16 @@
    "vix": 19.51,
    "fg": 34,
    "y10": 4.98,
-   "verdict": "밸류에이션은 과열이지만 심리는 아직 공포권에 머물러 신호가 엇갈립니다. Kalpheon Index는 50점으로 주의 단계이고 사이클 위치 P는 72.0%입니다.",
-   "falsify": "CAPE가 32를 밑돌고 버핏지표가 200% 아래로 내려오면 과열 판정이 틀린 것이고, 공포탐욕지수가 55를 넘고 AAII 약세가 35% 아래로 내려가면 공포권 판단이 틀린 것입니다.",
    "asof": "2026-11-10",
    "counts": [
     2,
     3,
     2
    ],
-   "sig": {
-    "cape": [
-     39.7,
-     "red"
-    ],
-    "bi": [
-     222.9,
-     "red"
-    ],
-    "fg": [
-     34,
-     "yellow"
-    ],
-    "aaii": [
-     48.4,
-     "yellow"
-    ],
-    "odte": [
-     63,
-     "yellow"
-    ],
-    "vix": [
-     19.51,
-     "green"
-    ],
-    "spread": [
-     0.25,
-     "green"
-    ]
-   },
-   "stale": [
-    "MOVE",
-    "MOVE 등락"
-   ],
    "og": true,
    "en": {
     "level": "Caution",
-    "stage": "New Paradigm",
-    "verdict": "Valuations are stretched but sentiment is still fearful, so the signals disagree. The Kalpheon Index is 50 in the Caution stage and Cycle Position (P) is 72.0%.",
-    "falsify": "The stretched-valuation call is wrong if CAPE falls below 32 and the Buffett Indicator drops under 200%; the fear reading is wrong if the Fear & Greed Index rises above 55 and AAII bears fall under 35%.",
-    "stale": [
-     "MOVE",
-     "MOVE change"
-    ]
+    "stage": "New Paradigm"
    }
   },
   {
