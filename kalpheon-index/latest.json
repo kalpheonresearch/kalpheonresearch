@@ -1,31 +1,31 @@
 {
  "name": "Kalpheon Index",
- "date": "2026-11-30",
- "market_asof": "2026-11-30",
- "score": 64,
+ "date": "2026-12-02",
+ "market_asof": "2026-12-01",
+ "score": 57,
  "scale": "0-100 (higher = more warning signals)",
  "zone": "caution",
  "level": {
   "ko": "주의",
   "en": "Caution"
  },
- "cycle_position_pct": 73,
+ "cycle_position_pct": 74,
  "stage": {
   "ko": "새로운 논리 탄생",
   "en": "New Paradigm"
  },
- "change_vs_previous": 0,
+ "change_vs_previous": -7,
  "signals": {
   "cape": {
    "value": 39.37,
    "status": "red"
   },
   "bi": {
-   "value": 218,
+   "value": 221.7,
    "status": "red"
   },
   "fg": {
-   "value": 29,
+   "value": 35,
    "status": "yellow"
   },
   "aaii": {
@@ -37,8 +37,8 @@
    "status": "yellow"
   },
   "vix": {
-   "value": 21.96,
-   "status": "yellow"
+   "value": 19.26,
+   "status": "green"
   },
   "spread": {
    "value": 0.19,
@@ -47,16 +47,16 @@
  },
  "counts": {
   "red": 2,
-  "yellow": 5,
-  "green": 0
+  "yellow": 4,
+  "green": 1
  },
  "urls": {
   "page_ko": "https://kalpheonresearch.com/kalpheon-index/",
   "page_en": "https://kalpheonresearch.com/kalpheon-index/en/",
   "badge_ko": "https://kalpheonresearch.com/kalpheon-index/badge.svg",
   "badge_en": "https://kalpheonresearch.com/kalpheon-index/badge-en.svg",
-  "report_ko": "https://kalpheonresearch.com/reports/daily/2026-11-30.html",
-  "report_en": "https://kalpheonresearch.com/reports/daily/en/2026-11-30.html"
+  "report_ko": "https://kalpheonresearch.com/reports/daily/2026-12-02.html",
+  "report_en": "https://kalpheonresearch.com/reports/daily/en/2026-12-02.html"
  },
  "source": "Kalpheon Research",
  "attribution": "Please cite as: Kalpheon Index, Kalpheon Research, with a link to the page URL.",
