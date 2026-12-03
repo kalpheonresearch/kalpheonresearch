@@ -3,32 +3,32 @@
  "reports": [
   {
    "date": "2026-12-02",
-   "score": 57,
+   "score": 50,
    "level": "주의",
-   "p": 74,
+   "p": 72,
    "stage": "새로운 논리 탄생",
-   "vix": 19.26,
-   "fg": 35,
-   "y10": 5.05,
-   "verdict": "밸류에이션은 과열이지만 변동성은 가라앉아 신호가 엇갈립니다. Kalpheon Index는 57점, 사이클 위치 P는 74.2%로 주의 단계이며 위험 경계선인 67점까지 10점 남았습니다.",
+   "vix": 18.39,
+   "fg": 32,
+   "y10": 5.07,
+   "verdict": "밸류에이션은 과열인데 변동성은 낮고 심리는 위축돼 신호가 엇갈립니다. Kalpheon Index는 50점, 사이클 위치 P는 72.1%로 주의 단계입니다.",
    "falsify": "VIX 30 상회와 공포탐욕 25 하회가 함께 나와 Kalpheon Index가 67점 이상으로 올라가거나, 반대로 공포탐욕 55 상회와 AAII 약세 35% 하회가 함께 나오면 이 판정은 틀린 것입니다.",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "counts": [
     2,
-    4,
-    1
+    3,
+    2
    ],
    "sig": {
     "cape": [
-     39.37,
+     39.4,
      "red"
     ],
     "bi": [
-     221.7,
+     221,
      "red"
     ],
     "fg": [
-     35,
+     32,
      "yellow"
     ],
     "aaii": [
@@ -40,16 +40,15 @@
      "yellow"
     ],
     "vix": [
-     19.26,
+     18.39,
      "green"
     ],
     "spread": [
-     0.19,
-     "yellow"
+     0.21,
+     "green"
     ]
    },
    "stale": [
-    "10Y-2Y 스프레드",
     "MOVE",
     "MOVE 등락"
    ],
@@ -57,10 +56,9 @@
    "en": {
     "level": "Caution",
     "stage": "New Paradigm",
-    "verdict": "Valuations are stretched but volatility has calmed, so the signals disagree. The Kalpheon Index is 57 and Cycle Position (P) is 74.2%, in the Caution stage and 10 points below the Danger threshold of 67.",
-    "falsify": "This call is wrong if the VIX rises above 30 and Fear & Greed falls below 25, lifting the Kalpheon Index to 67 or higher, or if Fear & Greed rises above 55 while AAII bears fall below 35%.",
+    "verdict": "Valuations are stretched, volatility is low and sentiment is wary, so signals disagree. The Kalpheon Index stands at 50 and Cycle Position (P) at 72.1%, in the Caution stage.",
+    "falsify": "This view is wrong if the VIX tops 30 while the Fear & Greed Index falls below 25, lifting the Kalpheon Index to 67 or higher, or if Fear & Greed tops 55 while AAII bears drop below 35%.",
     "stale": [
-     "10Y-2Y spread",
      "MOVE",
      "MOVE change"
     ]
