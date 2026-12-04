@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "reports": [
+  {
+   "date": "2026-12-03",
+   "score": 43,
+   "level": "주의",
+   "p": 76,
+   "stage": "새로운 논리 탄생",
+   "vix": 18.46,
+   "fg": 47,
+   "y10": 5.06,
+   "verdict": "주가는 여전히 비싼데 심리는 공포에서 빠르게 풀려 신호가 엇갈립니다. Kalpheon Index는 43점, 사이클 위치 P는 75.7%로 주의 단계입니다.",
+   "falsify": "VIX 30 상회, 공포탐욕 25 하회, AAII 약세 50% 상회가 함께 나타나 Kalpheon Index가 67점 이상이 되거나, 공포탐욕 55 상회와 0DTE 65% 상회가 겹쳐 심리까지 과열로 돌아서면 이 판정은 틀린 것입니다.",
+   "asof": "2026-12-03",
+   "counts": [
+    2,
+    2,
+    3
+   ],
+   "sig": {
+    "cape": [
+     38.26,
+     "red"
+    ],
+    "bi": [
+     221,
+     "red"
+    ],
+    "fg": [
+     47,
+     "yellow"
+    ],
+    "aaii": [
+     34.7,
+     "green"
+    ],
+    "odte": [
+     63,
+     "yellow"
+    ],
+    "vix": [
+     18.46,
+     "green"
+    ],
+    "spread": [
+     0.22,
+     "green"
+    ]
+   },
+   "stale": [],
+   "og": true,
+   "en": {
+    "level": "Caution",
+    "stage": "New Paradigm",
+    "verdict": "Stocks remain expensive while fear is easing fast, so the signals still disagree. The Kalpheon Index is 43 and Cycle Position (P) is 75.7%, in the Caution stage.",
+    "falsify": "This call is wrong if VIX above 30, Fear & Greed below 25 and AAII bears above 50% arrive together and lift the Kalpheon Index to 67 or higher, or if Fear & Greed above 55 and 0DTE share above 65% show sentiment turning overheated.",
+    "stale": []
+   }
+  },
   {
    "date": "2026-12-02",
    "score": 50,
@@ -849,68 +906,16 @@
    "vix": 18.7,
    "fg": 40,
    "y10": 4.98,
-   "verdict": "밸류에이션은 과열권이고 투자심리는 아직 공포 쪽이라 신호가 엇갈립니다. Kalpheon Index는 57점, 사이클 위치 P는 72.8%로 주의 단계가 이어지고 있습니다.",
-   "falsify": "CAPE 32 하회와 버핏지표 200% 하회가 함께 나오거나, 공포탐욕 55 상회와 AAII 약세 35% 하회가 동시에 나오면 이 판정은 틀린 것입니다.",
    "asof": "2026-11-12",
    "counts": [
     3,
     2,
     2
    ],
-   "sig": {
-    "cape": [
-     40.24,
-     "red"
-    ],
-    "bi": [
-     227.5,
-     "red"
-    ],
-    "fg": [
-     40,
-     "yellow"
-    ],
-    "aaii": [
-     51.4,
-     "red"
-    ],
-    "odte": [
-     63,
-     "yellow"
-    ],
-    "vix": [
-     18.7,
-     "green"
-    ],
-    "spread": [
-     0.25,
-     "green"
-    ]
-   },
-   "stale": [
-    "10Y-2Y 스프레드",
-    "10년물 등락",
-    "BTC",
-    "GOLD",
-    "MOVE",
-    "MOVE 등락",
-    "美10년물"
-   ],
    "og": true,
    "en": {
     "level": "Caution",
-    "stage": "New Paradigm",
-    "verdict": "Valuations are stretched but sentiment is still on the fearful side, so the signals disagree. The Kalpheon Index stands at 57 and Cycle Position (P) at 72.8%, keeping the Caution stage in place.",
-    "falsify": "This call is wrong if CAPE falls below 32 together with the Buffett Indicator below 200%, or if Fear & Greed rises above 55 while AAII bears drop below 35%.",
-    "stale": [
-     "10Y change",
-     "10Y-2Y spread",
-     "BTC",
-     "GOLD",
-     "MOVE",
-     "MOVE change",
-     "US 10Y"
-    ]
+    "stage": "New Paradigm"
    }
   },
   {
